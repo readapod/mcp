@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "readapod": {
+      "command": "npx",
+      "args": ["-y", "readapod-mcp"],
+      "env": {
+        "READAPOD_API_KEY": "rp_live_YOUR_TOKEN"
+      }
+    }
+  }
+}

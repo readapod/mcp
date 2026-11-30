@@ -1,0 +1,48 @@
+{
+  "name": "readapod-mcp",
+  "version": "0.1.0",
+  "description": "Official Model Context Protocol (MCP) stdio bridge for Readapod: connect podcast & YouTube transcripts, close readings, highlights and Markdown notes to Claude, Cursor, Codex and Obsidian.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://readapod.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/readapod/mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/readapod/mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "readapod",
+    "podcast",
+    "podcast-transcript",
+    "youtube-transcript",
+    "claude",
+    "cursor",
+    "codex",
+    "obsidian",
+    "notes"
+  ],
+  "bin": {
+    "readapod-mcp": "./bin/readapod-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "typecheck": "node --check src/bridge.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

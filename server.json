@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.readapod/readapod",
+  "description": "Connect Readapod podcast & YouTube transcripts, close readings, highlights and Markdown notes to Claude, Cursor, Codex and Obsidian.",
+  "repository": {
+    "url": "https://github.com/readapod/mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://readapod.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer token (`Bearer rp_live_...`) from https://readapod.com/account#api. Omit to use public link resolution and citation tools.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "readapod-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "READAPOD_API_KEY",
+          "description": "Readapod personal access token from https://readapod.com/account#api (optional for public resolve_link and cite_episode tools).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

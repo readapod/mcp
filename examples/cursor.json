@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "readapod": {
+      "url": "https://readapod.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer rp_live_YOUR_TOKEN"
+      }
+    }
+  }
+}
