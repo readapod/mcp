@@ -4,7 +4,7 @@
   "description": "Official Model Context Protocol (MCP) stdio bridge for Readapod: connect podcast & YouTube transcripts, close readings, highlights and Markdown notes to Claude, Cursor, Codex and Obsidian.",
   "type": "module",
   "license": "MIT",
-  "homepage": "https://readapod.com/mcp",
+  "homepage": "https://readapod.com/docs/mcp",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/readapod/mcp.git"

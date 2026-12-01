@@ -10,7 +10,7 @@ Official Model Context Protocol (MCP) server and zero-dependency stdio bridge fo
 - **Agent Skill:** [readapod/skill](https://github.com/readapod/skill) (`npx skills add readapod/skill`)
 - **Zero runtime dependencies · Node.js >= 20 · MIT License · Free account included**
 
-> Documentation: [readapod.com/mcp](https://readapod.com/mcp) · Create a token: [readapod.com/account#api](https://readapod.com/account#api)
+> Documentation: [readapod.com/docs/mcp](https://readapod.com/docs/mcp) · Create a token: [readapod.com/account#api](https://readapod.com/account#api)
 
 ## Connect via Remote MCP (Recommended)
 
