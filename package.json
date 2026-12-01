@@ -27,7 +27,7 @@
     "notes"
   ],
   "bin": {
-    "readapod-mcp": "./bin/readapod-mcp.mjs"
+    "readapod-mcp": "bin/readapod-mcp.mjs"
   },
   "files": [
     "bin",
